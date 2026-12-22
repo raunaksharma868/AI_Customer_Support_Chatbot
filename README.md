@@ -7,6 +7,15 @@ An AI-powered customer support chatbot that answers user questions based on uplo
 
 This project allows users to upload customer support PDF documents and ask questions in natural language. The chatbot retrieves relevant information from the document and generates accurate answers using an AI language model.
 
+
+## 🌐 Live Demo
+
+Try the chatbot online:
+
+[Open AI Customer Support Chatbot]
+https://aicustomersupportchatbot-k9okz3szhffaetzwnumak6.streamlit.app/
+
+
 ## ✨ Features
 
 - PDF document upload
